@@ -48,6 +48,23 @@ I turn everyday workflow friction into practical software—shipping browser ext
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://buy-me-a-chai-pied.vercel.app/">
+        <img src="https://buy-me-a-chai-pied.vercel.app/opengraph-image" alt="Buy Me a Chai" width="100%" />
+      </a>
+      <h3>Buy Me a Chai ☕</h3>
+      <p>An India-first, UPI-first creator support platform with 0% platform fees. Creators launch a support page in 30 seconds, customize chai tiers, upload avatars, download branded UPI QR posters, and receive direct UPI payments via GPay, PhonePe, Paytm, or BHIM.</p>
+      <p>
+        <code>Next.js 15</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Supabase</code> · <code>Framer Motion</code>
+      </p>
+      <p>
+        <a href="https://buy-me-a-chai-pied.vercel.app/"><strong>Website</strong></a> ·
+        <a href="https://github.com/whypriyansshu/buy-me-a-chai"><strong>Source Code</strong></a> ·
+        <a href="https://buy-me-a-chai-pied.vercel.app/explore"><strong>Explore Creators</strong></a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
