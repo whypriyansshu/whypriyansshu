@@ -1,6 +1,6 @@
 <div align="left">
 
-# PЯIYANSHU 
+# PЯIYANSHU · Priyanshu Patel
 
 **Creative Technologist & Product Builder** · B.Tech CSE (AI & ML), Newton School of Technology, ADYPU Pune
 
@@ -33,7 +33,7 @@ I turn everyday workflow friction into practical software—shipping browser ext
     </td>
     <td width="50%" valign="top">
       <a href="https://nst-sidekkickk.vercel.app/">
-        <img src="https://raw.githubusercontent.com/whypriyansshu/nst-sidekkick/main/assets/og.png" alt="NST Sidekick" width="100%" />
+        <img src="https://raw.githubusercontent.com/whypriyansshu/nst-sidekkick/main/assets/logo.png" alt="NST Sidekick" width="56" />
       </a>
       <h3>NST Sidekick</h3>
       <p>A lightweight student productivity extension designed to improve everyday workflows at Newton School of Technology, starting with Newton Playground editor controls.</p>
