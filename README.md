@@ -1,6 +1,6 @@
 <div align="left">
 
-# PЯIYANSHU 
+# PЯIYANSHU · Priyanshu Patel
 
 **Creative Technologist & Product Builder** · B.Tech CSE (AI & ML), Newton School of Technology, ADYPU Pune
 
@@ -18,7 +18,7 @@ I turn everyday workflow friction into practical software—shipping browser ext
   <tr>
     <td width="50%" valign="top">
       <a href="https://newtooon-attendance.vercel.app/">
-        <img src="https://raw.githubusercontent.com/whypriyansshu/newton-attendance-extension-/main/icons/icon128.png" alt="Newton Attendance" width="56" />
+        <img src="assets/newton-attendance-banner.png" alt="Newton Attendance" width="100%" />
       </a>
       <h3>Newton Attendance</h3>
       <p>An attendance management extension built to help Newton School students track attendance, understand subject-wise performance, and plan their classes.</p>
