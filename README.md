@@ -37,14 +37,14 @@ I turn everyday workflow friction into practical software—shipping browser ext
         <img src="assets/nst-sidekick-banner.png" alt="NST Sidekick" width="100%" />
       </a>
       <h3>NST Sidekick</h3>
-      <p>A lightweight student productivity extension for Newton Playground—adding editor text-size controls (12–36 px) via a Monaco bridge, a draggable floating toolbar, and locally saved preferences. This repository hosts the landing page, interactive demo, and packaged extension ZIP.</p>
+      <p>A lightweight student productivity extension for Newton Playground—adding editor text-size controls (12–36 px) via a Monaco bridge, a draggable floating toolbar, and locally saved preferences.</p>
       <p>
         <code>Manifest V3</code> · <code>JavaScript</code> · <code>HTML / CSS</code> · <code>Vercel</code>
       </p>
       <p>
         <a href="https://nst-sidekkickk.vercel.app/"><strong>Website &amp; Demo</strong></a> ·
-        <a href="https://github.com/whypriyansshu/nst-sidekkick"><strong>Website &amp; ZIP Repo</strong></a> ·
-        <a href="https://nst-sidekkickk.vercel.app/#install"><strong>Install Guide</strong></a>
+        <a href="https://github.com/whypriyansshu/nst-sidekick-extension"><strong>Source Code</strong></a> ·
+        <a href="https://nst-sidekkickk.vercel.app/#install"><strong>Installation Guide</strong></a>
       </p>
     </td>
   </tr>
