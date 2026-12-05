@@ -1,6 +1,6 @@
 <div align="left">
 
-# PЯIYANSHU · Priyanshu Patel
+# PЯIYANSHU - Just a normal guy chasing abnormal dreams.
 
 **Creative Technologist & Product Builder**  
 B.Tech CSE (AI & ML) · Newton School of Technology, ADYPU Pune
