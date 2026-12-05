@@ -1,8 +1,9 @@
 <div align="left">
 
-# PЯIYANSHU 
+# PЯIYANSHU · Priyanshu Patel
 
-**Creative Technologist & Product Builder** · B.Tech CSE (AI & ML), Newton School of Technology, ADYPU Pune
+**Creative Technologist & Product Builder**  
+B.Tech CSE (AI & ML) · Newton School of Technology, ADYPU Pune
 
 I turn everyday workflow friction into practical software—shipping browser extensions, web tools, and visual experiences.
 
@@ -18,10 +19,10 @@ I turn everyday workflow friction into practical software—shipping browser ext
   <tr>
     <td width="50%" valign="top">
       <a href="https://newtooon-attendance.vercel.app/">
-        <img src="https://raw.githubusercontent.com/whypriyansshu/newton-attendance-extension-/main/icons/icon128.png" alt="Newton Attendance" width="56" />
+        <img src="assets/newton-attendance-banner.png" alt="Newton Attendance" width="100%" />
       </a>
       <h3>Newton Attendance</h3>
-      <p>An attendance management extension built to help Newton School students track attendance, understand subject-wise performance, and plan their classes.</p>
+      <p>Helps Newton School of Technology students track overall and subject-wise attendance, calculate bunk allowance, simulate upcoming classes with a "What if..." planner, and set custom 50–95% targets with background refresh alerts.</p>
       <p>
         <code>Manifest V3</code> · <code>JavaScript</code> · <code>Chrome Storage</code>
       </p>
@@ -33,17 +34,17 @@ I turn everyday workflow friction into practical software—shipping browser ext
     </td>
     <td width="50%" valign="top">
       <a href="https://nst-sidekkickk.vercel.app/">
-        <img src="https://raw.githubusercontent.com/whypriyansshu/nst-sidekkick/main/assets/logo.png" alt="NST Sidekick" width="56" />
+        <img src="assets/nst-sidekick-banner.png" alt="NST Sidekick" width="100%" />
       </a>
       <h3>NST Sidekick</h3>
-      <p>A lightweight student productivity extension designed to improve everyday workflows at Newton School of Technology, starting with Newton Playground editor controls.</p>
+      <p>A lightweight student productivity extension for Newton Playground—adding editor text-size controls (12–36 px) via a Monaco bridge, a draggable floating toolbar, and locally saved preferences.</p>
       <p>
         <code>Manifest V3</code> · <code>JavaScript</code> · <code>HTML / CSS</code> · <code>Vercel</code>
       </p>
       <p>
         <a href="https://nst-sidekkickk.vercel.app/"><strong>Website &amp; Demo</strong></a> ·
-        <a href="https://github.com/whypriyansshu/nst-sidekkick"><strong>Repository &amp; ZIP</strong></a> ·
-        <a href="https://github.com/whypriyansshu/nst-sidekkick#installation"><strong>Install Guide</strong></a>
+        <a href="https://github.com/whypriyansshu/nst-sidekick-extension"><strong>Source Code</strong></a> ·
+        <a href="https://nst-sidekkickk.vercel.app/#install"><strong>Installation Guide</strong></a>
       </p>
     </td>
   </tr>
@@ -51,23 +52,30 @@ I turn everyday workflow friction into practical software—shipping browser ext
 
 ---
 
-## Other Work
+## Flagship Work — Karigar
+
+**An AI-powered creator workspace exploring multilingual content creation, transcription, and editing workflows for Indian creators.**
+
+- **Status:** In development *(featured on [whypriyanshu.in](https://whypriyanshu.in/); source kept private)*.
+- **Focus areas (prototype & exploration):** Text-first / transcript-based editing UI, Hinglish and Indian-language captioning workflows, and creator-controlled caption presets.
+
+---
+
+## Selected Experiments & Other Work
 
 - **[Personal Portfolio](https://whypriyanshu.in/)** — Editorial portfolio and interactive Pune Metro case-study route showcasing product builds, creative direction, and engineering work *(source repository kept private)*.
-- **Karigar** — Product specification and rapid prototype focused on turning workflow friction into practical tooling *(featured on [whypriyanshu.in](https://whypriyanshu.in/))*.
 - **[progit2](https://github.com/whypriyansshu/progit2)** — Documentation and reproducibility coursework on `S-AI-Projects/progit2` covering Git server protocols, branching, and recovery workflows.
 
 ---
 
 ## Technologies & Tools
 
-- **Web & Extensions:** JavaScript, HTML, CSS, React / Next.js, Chrome Extensions (Manifest V3), Vercel
-- **Backend & Data:** Python, FastAPI, Flask, Express, SQLite, PostgreSQL, SQLAlchemy, Pydantic
-- **Creative & Motion:** DaVinci Resolve, After Effects, Premiere Pro, Photoshop
+- **Actively Using:** JavaScript, HTML, CSS, Chrome Extensions (Manifest V3), Python, Vercel, Git / GitHub, DaVinci Resolve, After Effects, Premiere Pro, Photoshop
+- **Exploring & Building With:** React / Next.js, FastAPI, Flask, Express, PostgreSQL, SQLite, SQLAlchemy, Pydantic
 
 ---
 
-## Connect
+## Contact
 
 - **Portfolio:** [whypriyanshu.in](https://whypriyanshu.in/)
 - **LinkedIn:** [Priyanshu Patel](https://www.linkedin.com/in/priyanshu-patel-15637441a/)
