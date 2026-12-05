@@ -60,8 +60,8 @@ I turn everyday workflow friction into practical software—shipping browser ext
       </p>
       <p>
         <a href="https://buy-me-a-chai-pied.vercel.app/"><strong>Website</strong></a> ·
-        <a href="https://github.com/whypriyansshu/buy-me-a-chai"><strong>Source Code</strong></a> ·
-        <a href="https://buy-me-a-chai-pied.vercel.app/explore"><strong>Explore Creators</strong></a>
+        <a href="https://buy-me-a-chai-pied.vercel.app/explore"><strong>Explore Creators</strong></a> ·
+        <em>(source kept private)</em>
       </p>
     </td>
   </tr>
