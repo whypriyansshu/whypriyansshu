@@ -44,7 +44,7 @@ I turn everyday workflow friction into practical software—shipping browser ext
       <p>
         <a href="https://nst-sidekkickk.vercel.app/"><strong>Website &amp; Demo</strong></a> ·
         <a href="https://github.com/whypriyansshu/nst-sidekick-extension"><strong>Source Code</strong></a> ·
-        <a href="https://nst-sidekkickk.vercel.app/#install"><strong>Installation Guide</strong></a>
+        <a href="https://github.com/whypriyansshu/nst-sidekick-extension#installation"><strong>Installation Guide</strong></a>
       </p>
     </td>
   </tr>
