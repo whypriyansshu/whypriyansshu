@@ -2,7 +2,7 @@
 
 # PЯIYANSHU - Just a normal guy chasing abnormal dreams.
 
-**Creative Technologist & Product Builder**  
+**Building Things That Matter**  
 B.Tech CSE (AI & ML) · Newton School of Technology, ADYPU Pune
 
 I turn everyday workflow friction into practical software—shipping browser extensions, web tools, and visual experiences.
