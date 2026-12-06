@@ -65,6 +65,19 @@ I turn everyday workflow friction into practical software—shipping browser ext
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <img src="assets/trundle-banner.png" alt="Trundle — Autonomous macOS Desktop Organizer" width="100%" />
+      <h3>Trundle</h3>
+      <p>A native macOS desktop organizer where an autonomous tracked crawler sweeps your Desktop with a geometric LiDAR beam, drives to real Finder icon coordinates, sorts clutter into reviewable folders with zero deletions, and provides inode-verified one-click Undo and duplicate review.</p>
+      <p>
+        <code>Swift 5</code> · <code>SwiftUI</code> · <code>AppKit</code> · <code>AVAudioEngine</code> · <code>macOS 15+</code>
+      </p>
+      <p>
+        <em>Native macOS App · (source kept private)</em>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
