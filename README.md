@@ -17,6 +17,39 @@ I turn everyday workflow friction into practical software—shipping browser ext
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://trundle-web-tawny.vercel.app/">
+        <img src="assets/trundle-banner.png" alt="Trundle — Autonomous macOS Desktop Organizer" width="100%" />
+      </a>
+      <h3>Trundle</h3>
+      <p>A native macOS desktop organizer where an autonomous tracked crawler sweeps your Desktop with a geometric LiDAR beam, drives to real Finder icon coordinates, sorts clutter into reviewable folders with zero deletions, and provides inode-verified one-click Undo and duplicate review.</p>
+      <p>
+        <code>Swift 5</code> · <code>SwiftUI</code> · <code>AppKit</code> · <code>AVAudioEngine</code> · <code>macOS 15+</code>
+      </p>
+      <p>
+        <a href="https://trundle-web-tawny.vercel.app/"><strong>Website</strong></a> ·
+        <em>Native macOS App · (source kept private)</em>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://buy-me-a-chai-pied.vercel.app/">
+        <img src="https://buy-me-a-chai-pied.vercel.app/opengraph-image" alt="Buy Me a Chai" width="100%" />
+      </a>
+      <h3>Buy Me a Chai ☕</h3>
+      <p>An India-first, UPI-first creator support platform with 0% platform fees. Creators launch a support page in 30 seconds, customize chai tiers, upload avatars, download branded UPI QR posters, and receive direct UPI payments via GPay, PhonePe, Paytm, or BHIM.</p>
+      <p>
+        <code>Next.js 15</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Supabase</code> · <code>Framer Motion</code>
+      </p>
+      <p>
+        <a href="https://buy-me-a-chai-pied.vercel.app/"><strong>Website</strong></a> ·
+        <a href="https://buy-me-a-chai-pied.vercel.app/explore"><strong>Explore Creators</strong></a> ·
+        <em>(source kept private)</em>
+      </p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://newtooon-attendance.vercel.app/">
         <img src="assets/newton-attendance-banner.png" alt="Newton Attendance" width="100%" />
@@ -45,39 +78,6 @@ I turn everyday workflow friction into practical software—shipping browser ext
         <a href="https://nst-sidekkickk.vercel.app/"><strong>Website &amp; Demo</strong></a> ·
         <a href="https://github.com/whypriyansshu/nst-sidekick-extension"><strong>Source Code</strong></a> ·
         <a href="https://github.com/whypriyansshu/nst-sidekick-extension#installation"><strong>Installation Guide</strong></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <a href="https://buy-me-a-chai-pied.vercel.app/">
-        <img src="https://buy-me-a-chai-pied.vercel.app/opengraph-image" alt="Buy Me a Chai" width="100%" />
-      </a>
-      <h3>Buy Me a Chai ☕</h3>
-      <p>An India-first, UPI-first creator support platform with 0% platform fees. Creators launch a support page in 30 seconds, customize chai tiers, upload avatars, download branded UPI QR posters, and receive direct UPI payments via GPay, PhonePe, Paytm, or BHIM.</p>
-      <p>
-        <code>Next.js 15</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Supabase</code> · <code>Framer Motion</code>
-      </p>
-      <p>
-        <a href="https://buy-me-a-chai-pied.vercel.app/"><strong>Website</strong></a> ·
-        <a href="https://buy-me-a-chai-pied.vercel.app/explore"><strong>Explore Creators</strong></a> ·
-        <em>(source kept private)</em>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <a href="https://trundle-web-tawny.vercel.app/">
-        <img src="assets/trundle-banner.png" alt="Trundle — Autonomous macOS Desktop Organizer" width="100%" />
-      </a>
-      <h3>Trundle</h3>
-      <p>A native macOS desktop organizer where an autonomous tracked crawler sweeps your Desktop with a geometric LiDAR beam, drives to real Finder icon coordinates, sorts clutter into reviewable folders with zero deletions, and provides inode-verified one-click Undo and duplicate review.</p>
-      <p>
-        <code>Swift 5</code> · <code>SwiftUI</code> · <code>AppKit</code> · <code>AVAudioEngine</code> · <code>macOS 15+</code>
-      </p>
-      <p>
-        <a href="https://trundle-web-tawny.vercel.app/"><strong>Website</strong></a> ·
-        <em>Native macOS App · (source kept private)</em>
       </p>
     </td>
   </tr>
