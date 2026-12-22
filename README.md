@@ -81,6 +81,38 @@ I turn everyday workflow friction into practical software—shipping browser ext
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://priyanshu-room.vercel.app/">
+        <img src="assets/priyanshu-xp-banner.png" alt="Priyanshu XP — Interactive 3D Studio & CRT Portfolio" width="100%" />
+      </a>
+      <h3>Priyanshu XP (3D Studio)</h3>
+      <p>Interactive Three.js &amp; GLSL studio desk with backlit room shaders, tactile chai &amp; Spotify boombox audio, a 20-app Windows XP CRT desktop, and an embedded classic <code>whypriyanshu.in</code> view.</p>
+      <p>
+        <code>Three.js</code> · <code>GLSL</code> · <code>JavaScript</code> · <code>Vercel</code>
+      </p>
+      <p>
+        <a href="https://priyanshu-room.vercel.app/"><strong>Website</strong></a> ·
+        <a href="https://priyanshu-room.vercel.app/xp"><strong>Boot XP Direct</strong></a> ·
+        <em>(source kept private)</em>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://whypriyanshu.in/">
+        <img src="assets/pune-metro-banner.png" alt="Pune Metro Portfolio — PЯIYANSHU's Desk" width="100%" />
+      </a>
+      <h3>Pune Metro Portfolio</h3>
+      <p>Editorial desk portfolio featuring an interactive PCMC → Vanaz Pune Metro case-study ride, pinned origin diary chapters, GSAP choreography, and director cursor physics.</p>
+      <p>
+        <code>GSAP</code> · <code>Lenis</code> · <code>Tailwind CSS</code> · <code>JavaScript</code>
+      </p>
+      <p>
+        <a href="https://whypriyanshu.in/"><strong>Website</strong></a> ·
+        <a href="https://whypriyanshu.in/#pune-metro"><strong>Ride Pune Metro</strong></a> ·
+        <em>(source kept private)</em>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -96,8 +128,6 @@ I turn everyday workflow friction into practical software—shipping browser ext
 
 ## Selected Experiments & Other Work
 
-- **[Personal Portfolio](https://whypriyanshu.in/)** — Editorial portfolio and interactive Pune Metro case-study route showcasing product builds, creative direction, and engineering work *(source repository kept private)*.
-- **[3D Studio Room & Priyanshu XP](https://priyanshu-room.vercel.app/)** — Interactive Three.js and GLSL studio workstation featuring backlit room shaders, tactile chai & Tame Impala Web Audio props, a 20-app Windows XP CRT desktop, and an embedded classic `whypriyanshu.in` mode *(source repository kept private)*.
 - **[progit2](https://github.com/whypriyansshu/progit2)** — Documentation and reproducibility coursework on `S-AI-Projects/progit2` covering Git server protocols, branching, and recovery workflows.
 
 ---
