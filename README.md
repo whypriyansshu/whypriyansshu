@@ -7,7 +7,7 @@ B.Tech CSE (AI & ML) · Newton School of Technology, ADYPU Pune
 
 I turn everyday workflow friction into practical software—shipping browser extensions, web tools, and visual experiences.
 
-[Portfolio — whypriyanshu.in](https://whypriyanshu.in/) · [LinkedIn](https://www.linkedin.com/in/priyanshu-patel-15637441a/) · [X](https://x.com/whypriyansshu)
+[Portfolio — whypriyanshu.in](https://whypriyanshu.in/) · [3D Studio — Priyanshu XP](https://priyanshu-room.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/priyanshu-patel-15637441a/) · [X](https://x.com/whypriyansshu)
 
 </div>
 
@@ -97,6 +97,7 @@ I turn everyday workflow friction into practical software—shipping browser ext
 ## Selected Experiments & Other Work
 
 - **[Personal Portfolio](https://whypriyanshu.in/)** — Editorial portfolio and interactive Pune Metro case-study route showcasing product builds, creative direction, and engineering work *(source repository kept private)*.
+- **[3D Studio Room & Priyanshu XP](https://priyanshu-room.vercel.app/)** — Interactive Three.js and GLSL studio workstation featuring backlit room shaders, tactile chai & Tame Impala Web Audio props, a 20-app Windows XP CRT desktop, and an embedded classic `whypriyanshu.in` mode *(source repository kept private)*.
 - **[progit2](https://github.com/whypriyansshu/progit2)** — Documentation and reproducibility coursework on `S-AI-Projects/progit2` covering Git server protocols, branching, and recovery workflows.
 
 ---
@@ -104,13 +105,14 @@ I turn everyday workflow friction into practical software—shipping browser ext
 ## Technologies & Tools
 
 - **Actively Using:** JavaScript, HTML, CSS, Chrome Extensions (Manifest V3), Python, Vercel, Git / GitHub, DaVinci Resolve, After Effects, Premiere Pro, Photoshop
-- **Exploring & Building With:** React / Next.js, FastAPI, Flask, Express, PostgreSQL, SQLite, SQLAlchemy, Pydantic
+- **Exploring & Building With:** Three.js, WebGL, React / Next.js, FastAPI, Flask, Express, PostgreSQL, SQLite, SQLAlchemy, Pydantic
 
 ---
 
 ## Contact
 
 - **Portfolio:** [whypriyanshu.in](https://whypriyanshu.in/)
+- **3D Studio:** [priyanshu-room.vercel.app](https://priyanshu-room.vercel.app/)
 - **LinkedIn:** [Priyanshu Patel](https://www.linkedin.com/in/priyanshu-patel-15637441a/)
 - **GitHub:** [@whypriyansshu](https://github.com/whypriyansshu)
 - **X:** [@whypriyansshu](https://x.com/whypriyansshu)
